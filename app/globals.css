@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #fffaf7;
+  color: #3f2d2d;
+  font-family: Arial, sans-serif;
+}
+
+.hero-btn {
+  background: #f4cfd1;
+  padding: 14px 28px;
+  border-radius: 999px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  opacity: 0.9;
+}

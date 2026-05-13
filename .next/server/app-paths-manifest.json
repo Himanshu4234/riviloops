@@ -1,0 +1,7 @@
+{
+  "/success/page": "app/success/page.js",
+  "/checkout/page": "app/checkout/page.js",
+  "/category/[category]/page": "app/category/[category]/page.js",
+  "/page": "app/page.js",
+  "/product/[id]/page": "app/product/[id]/page.js"
+}

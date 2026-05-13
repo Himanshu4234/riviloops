@@ -1,0 +1,19 @@
+{
+  "node": {
+    "40b35df94697aa4dd976bed22909ddde7d4e67b9a6": {
+      "workers": {
+        "app/checkout/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsatyaprakash%2FDownloads%2Friviloops-project%2Fapp%2Fcheckout%2Factions.ts%22%2C%5B%7B%22id%22%3A%2240b35df94697aa4dd976bed22909ddde7d4e67b9a6%22%2C%22exportedName%22%3A%22placeOrder%22%2C%22filename%22%3A%22app%2Fcheckout%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/checkout/page": "action-browser"
+      },
+      "filename": "app/checkout/actions.ts",
+      "exportedName": "placeOrder"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "JW1zt5HkC4n+duOEJwl9qmyMwggim3NFYICHA8+43BI="
+}
